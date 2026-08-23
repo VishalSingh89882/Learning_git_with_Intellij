@@ -1,1 +1,1 @@
-this has a ui updates as a part of feature 2.
+this has a ui updates as a part of UI update feature 2.
